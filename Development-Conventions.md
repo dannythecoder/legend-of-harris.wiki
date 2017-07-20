@@ -1,5 +1,3 @@
-# Development Conventions
-
 ## Artwork conventions
 * PNG format for textures/sprites
 
