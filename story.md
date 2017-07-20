@@ -18,6 +18,12 @@ All weapons are non-lethal, but they can still save the player from enemies.
 * Puzzle Cube - Confuse the enemy into running away screaming
 * Red Swingline Stapler - Worry the enemy into walking away slowly
 
+## Items
+Items are scattered throughout the levels, usually inside a Manila envelope.
+* Tech Memos
+* Pens
+* ?
+
 # Music and Sound effects
 * Chiptunes
 * Monophonic sound effects
