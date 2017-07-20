@@ -1,0 +1,11 @@
+# References
+
+## Tools
+* A number of possible 2D art tools http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx
+
+## Game Development
+* Unity Manual: 2D - https://docs.unity3d.com/Manual/Unity2D.html
+* Unity Scripting Reference: https://docs.unity3d.com/ScriptReference/index.html
+* GitHub for Unity plugin: https://unity.github.com/
+
+## General
