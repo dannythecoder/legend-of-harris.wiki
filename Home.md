@@ -8,4 +8,4 @@ An 8-bit 2D platformer using non-lethal weaponry.
 
 [[References|references]]
 
-[[TODO Lists|todo]]
+To Do lists are tracked under Projects.
