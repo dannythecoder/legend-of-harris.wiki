@@ -7,5 +7,5 @@
 * Unity Manual: 2D - https://docs.unity3d.com/Manual/Unity2D.html
 * Unity Scripting Reference: https://docs.unity3d.com/ScriptReference/index.html
 * GitHub for Unity plugin: https://unity.github.com/
-
+* 2D or 3D, with links to 2D components: https://docs.unity3d.com/Manual/2Dor3D.html
 ## General
