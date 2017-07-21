@@ -1,5 +1,7 @@
 ## Artwork conventions
 * PNG format for textures/sprites
+* Weapons/Items/UI Elements 16px Square
+* Characters 16px Wide by 32px Tall
 
 ## Scripting conventions
 *
