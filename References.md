@@ -1,5 +1,3 @@
-# References
-
 ## Tools
 * A number of possible 2D art tools http://www.gamefromscratch.com/post/2013/06/11/Creating-art-for-your-game-when-you-are-a-programmer.aspx
 
