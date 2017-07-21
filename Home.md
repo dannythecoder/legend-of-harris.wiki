@@ -6,6 +6,6 @@ An 8-bit 2D platformer using non-lethal weaponry.
 
 [[Conventions|Development Conventions]]
 
-[[References|references]]
+[[References|References]]
 
 To Do lists are tracked under Projects.
