@@ -2,7 +2,7 @@
 
 An 8-bit 2D platformer using non-lethal weaponry.
 
-[[Story Development|story]]
+[[Story Development|Story]]
 
 [[Conventions|Development Conventions]]
 
