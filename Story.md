@@ -1,5 +1,3 @@
-# Story Development
-
 ## Plot
 Should there be a plot?
 
