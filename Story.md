@@ -88,7 +88,32 @@ A magic bubble pops up over Dan's head; a command line is shown and you hear key
 
 Dan's first script is *cowsay*, which he uses to confuse MANAGEMENT into keeping him from going back to work. If MANAGEMENT touches you, you have to go write e-mails (effectively you die).
 
-[more to come!]
+[Back to the lobby]
+Dan is back in the lobby (he can go back into the janitors closet, but Joe is doing janitor stuff in there without his hat and doesn't acknowledge that he knows you). Now there is a guy in a business suit close by and when you approach him, a computer monitor comes up over the screen in modal form and says:
+
+    WATCH OUT! This is a manager that wants you to create a power point slide for him. Confuse him quickly with your cowsay script by pressing 'j' when he gets close.
+
+When hitting 'j' on the keyboard, Dan strikes with his rubix cube. If the attacking is successful, the manager will blink and then explode into smoke (just like in zelda). If the manager gets Dan, Dan will blink, and if his dying inside meter goes to zero, x's will form over Dan's eyes and we will cut to a screen where Dan is in front of his computer looking sad. When the game loads back up, it will load from the most recent checkpoint, in this case just outside Joe's closet. 
+
+Dan wanders around a bit thwarting management. 
+
+There are a couple of people huddled next to a board on the wall. Dan can interact with them and the board and finds out that nobody can leave the Gateway building until management get's a JavaScript component of the Big Top Scenario generator built by the end of the day. If you try to leave through the doors, security will keep you from leaving. Security guys are covered in armor and cannot be confused by the rubix cube. 
+
+You can now enter the elevator to get to the second floor where the manager is that is keeping everyone from leaving gateway. This is a dungeon level. Dan needs to thwart multiple lower managers and admin to get to THE FIRST BOSS BATTLE. You must find the master key somewhere in the dungeon to get into the BOSSES office. 
+
+Once in the office, a gruff manager describes his menacing plan to keep everyone after hours until he has his JavaScript Component. Now that Dan is here, it is now his job to do JAVASCRIPT! 
+
+The screen changes and now we see from the side, Dan on the left and MANAGER on the right. Dan is sitting behind a computer and MANAGER is sitting behind a desk. This looks like a Street Fighter match, and a health bar is above Dan showing his health, and another above MANAGER is showing his health. [NEED HELP FIGURING OUT HOW TO DO THIS BATTLE]
+
+If Dan loses, we go back to the checkpoint, if Dan wins: KO!, the managers eyes get x's over them and we go back to the view of the managers office. 
+
+    Good job today Dan, you are showing great promise in JAVASCRIPT!
+
+Dan exits the elevator from the second floor. He can interact with employees who are somewhat thankful to him for making it so they can leave. (HIS LEGENDARY STATUS IS INCREASING). Dan can now leave Gateway to begin his quest to MPIF.
+
+[more to come] 
+
+
 
 ## Player Characters
 Maybe let the player name their character?: they can try, but the system will come back with "did you mean Dan Caudill?"
